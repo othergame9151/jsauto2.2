@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>J&S Automotive | Expert Mechanic Homebush | Cars, Trucks & Forklifts | Parramatta Rd</title>
+    <meta name="description" content="J&S Automotive Homebush - Professional mechanical repairs for cars, sports cars, trucks and forklifts. Servicing Inner West Sydney. Early starts for trades. Call 0412 850 329">
+    <meta name="keywords" content="mechanic Homebush, car repairs Sydney, truck repairs, forklift servicing, automotive repairs Parramatta Road, sports car mechanic, logbook servicing, brake repairs, engine repairs, Inner West Sydney mechanic">
+    <meta property="og:title" content="J&S Automotive | Mechanic Homebush | Cars, Trucks & Forklifts">
+    <meta property="og:description" content="Reliable automotive repairs in Homebush. Specialising in passenger cars, sports cars, trucks and forklift servicing. Serving Sydney Inner West.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Images/header.jpg">
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "J&S Automotive",
+      "image": "Images/header.jpg",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "50"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "242 Parramatta Rd",
+        "addressLocality": "Homebush",
+        "addressRegion": "NSW",
+        "postalCode": "2140",
+        "addressCountry": "AU"
+      },
+      "telephone": "+61412850329",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "06:30",
+          "closes": "15:30"
+        }
+      ],
+      "priceRange": "$$",
+      "url": "https://jsautomotive.com.au"
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #FF6B35;
+            --dark-bg: #1a1a1a;
+            --dark-secondary: #2a2a2a;
+            --dark-tertiary: #333333;
+            --text-light: #ffffff;
+            --text-gray: #cccccc;
+            --text-muted: #999999;
+            --accent-blue: #4A90E2;
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 2rem;
+            --spacing-lg: 4rem;
+            --spacing-xl: 6rem;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text-light);
+            background-color: var(--dark-bg);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-sm);
+        }
+
+        header {
+            background-color: var(--dark-bg);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: var(--spacing-sm) var(--spacing-sm);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-light);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--primary-color);
+        }
+
+        nav {
+            display: none;
+        }
+
+        nav.active {
+            display: block;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background-color: var(--dark-secondary);
+            padding: var(--spacing-sm);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+        }
+
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--primary-color);
+        }
+
+        .header-cta {
+            display: flex;
+            align-items: center;
+            gap: var(--spacing-sm);
+        }
+
+        .phone-number {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            display: none;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+        }
+
+        .btn-primary:hover {
+            background-color: #E85A28;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--text-light);
+            border: 2px solid var(--text-light);
+        }
+
+        .btn-secondary:hover {
+            background-color: var(--text-light);
+            color: var(--dark-bg);
+        }
+
+        .btn-small {
+            padding: 0.5rem 1rem;
+            font-size: 0.9rem;
+        }
+
+        .menu-toggle {
+            background: none;
+            border: none;
+            color: var(--text-light);
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: block;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('Images/header.jpg') center/cover;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            padding: var(--spacing-lg) var(--spacing-sm);
+        }
+
+        .hero-content {
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            line-height: 1.2;
+            margin-bottom: var(--spacing-sm);
+            font-weight: 800;
+        }
+
+        .hero-highlight {
+            color: var(--primary-color);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: var(--spacing-md);
+            color: var(--text-gray);
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: var(--spacing-sm);
+            flex-wrap: wrap;
+        }
+
+        .trust-bar {
+            background-color: var(--dark-secondary);
+            padding: var(--spacing-md) var(--spacing-sm);
+        }
+
+        .trust-items {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .trust-item {
+            text-align: center;
+            padding: var(--spacing-sm);
+        }
+
+        .trust-item h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+            color: var(--primary-color);
+        }
+
+        .trust-item p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        section {
+            padding: var(--spacing-lg) var(--spacing-sm);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: var(--spacing-sm);
+            font-weight: 700;
+        }
+
+        .section-header p {
+            color: var(--text-gray);
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+
+        .service-card {
+            background-color: var(--dark-secondary);
+            padding: var(--spacing-md);
+            border-radius: 8px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid var(--dark-tertiary);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.2);
+        }
+
+        .service-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: var(--spacing-sm);
+            color: var(--primary-color);
+        }
+
+        .service-card p {
+            color: var(--text-gray);
+            line-height: 1.7;
+            margin-bottom: var(--spacing-sm);
+            flex-grow: 1;
+        }
+
+        .features-section {
+            background-color: var(--dark-secondary);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+
+        .feature-item {
+            display: flex;
+            gap: var(--spacing-sm);
+            padding: var(--spacing-md);
+            background-color: var(--dark-bg);
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .feature-content h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-content p {
+            color: var(--text-gray);
+        }
+
+        .vehicles-section {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('Images/header.jpg') center/cover fixed;
+        }
+
+        .vehicles-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+
+        .vehicle-card {
+            background-color: rgba(42, 42, 42, 0.9);
+            padding: var(--spacing-md);
+            border-radius: 8px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .vehicle-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .vehicle-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: var(--spacing-xs);
+        }
+
+        .about-section {
+            background-color: var(--dark-bg);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+            align-items: center;
+        }
+
+        .about-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .about-text h2 {
+            font-size: 2rem;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .about-text p {
+            color: var(--text-gray);
+            margin-bottom: var(--spacing-sm);
+            line-height: 1.8;
+        }
+
+        .testimonials-section {
+            background-color: var(--dark-secondary);
+        }
+
+        .rating-header {
+            text-align: center;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .rating-stars {
+            font-size: 2rem;
+            color: #FFB800;
+            margin-bottom: 0.5rem;
+        }
+
+        .rating-text {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-light);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-md);
+        }
+
+        .testimonial-card {
+            background-color: var(--dark-bg);
+            padding: var(--spacing-md);
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .stars {
+            color: #FFB800;
+            font-size: 1.2rem;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .testimonial-text {
+            color: var(--text-gray);
+            margin-bottom: var(--spacing-sm);
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: var(--text-light);
+            margin-bottom: 0.25rem;
+        }
+
+        .testimonial-date {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .location-section {
+            background-color: var(--dark-bg);
+        }
+
+        .location-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+        }
+
+        .location-info {
+            background-color: var(--dark-secondary);
+            padding: var(--spacing-md);
+            border-radius: 8px;
+        }
+
+        .info-item {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .info-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.75rem;
+            color: var(--primary-color);
+        }
+
+        .info-item p, .info-item a {
+            color: var(--text-gray);
+            text-decoration: none;
+            font-size: 1.05rem;
+        }
+
+        .info-item a:hover {
+            color: var(--primary-color);
+        }
+
+        .hours-list {
+            list-style: none;
+        }
+
+        .hours-list li {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid var(--dark-tertiary);
+        }
+
+        .map-container {
+            width: 100%;
+            height: 450px;
+            background-color: var(--dark-secondary);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .contact-section {
+            background-color: var(--dark-secondary);
+        }
+
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--dark-bg);
+            padding: var(--spacing-lg);
+            border-radius: 8px;
+        }
+
+        .form-group {
+            margin-bottom: var(--spacing-md);
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 1px solid var(--dark-tertiary);
+            border-radius: 4px;
+            background-color: var(--dark-secondary);
+            color: var(--text-light);
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .error {
+            color: #ff4444;
+            font-size: 0.875rem;
+            margin-top: 0.25rem;
+            display: none;
+        }
+
+        .form-group.invalid .error {
+            display: block;
+        }
+
+        .form-group.invalid input,
+        .form-group.invalid textarea {
+            border-color: #ff4444;
+        }
+
+        .form-submit {
+            display: flex;
+            flex-direction: column;
+            gap: var(--spacing-sm);
+            align-items: stretch;
+        }
+
+        .cf-turnstile {
+            margin: 0 auto;
+        }
+
+        footer {
+            background-color: var(--dark-bg);
+            padding: var(--spacing-lg) var(--spacing-sm) var(--spacing-md);
+            border-top: 1px solid var(--dark-tertiary);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: var(--spacing-lg);
+            max-width: 1200px;
+            margin: 0 auto var(--spacing-lg);
+        }
+
+        .footer-section h3 {
+            color: var(--primary-color);
+            margin-bottom: var(--spacing-sm);
+            font-size: 1.2rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: var(--text-gray);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: var(--primary-color);
+        }
+
+        .footer-section p {
+            color: var(--text-gray);
+            line-height: 1.7;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: var(--spacing-md);
+            border-top: 1px solid var(--dark-tertiary);
+            color: var(--text-muted);
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s, transform 0.6s;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        #formMessage {
+            padding: var(--spacing-sm);
+            border-radius: 4px;
+            margin-bottom: var(--spacing-sm);
+            display: none;
+        }
+
+        #formMessage.success {
+            background-color: #4CAF50;
+            color: white;
+            display: block;
+        }
+
+        #formMessage.error {
+            background-color: #f44336;
+            color: white;
+            display: block;
+        }
+
+        @media (min-width: 768px) {
+            .menu-toggle {
+                display: none;
+            }
+
+            nav {
+                display: block;
+                position: static;
+                background: none;
+                padding: 0;
+            }
+
+            nav ul {
+                flex-direction: row;
+                gap: var(--spacing-md);
+            }
+
+            .phone-number {
+                display: inline;
+            }
+
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+
+            .trust-items {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .vehicles-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-content {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .location-content {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: repeat(3, 1fr);
+            }
+
+            .form-submit {
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+            }
+        }
+
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            border: none;
+            border-radius: 50%;
+            width: 3rem;
+            height: 3rem;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            background-color: #E85A28;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo">J&S <span>Automotive</span></a>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#vehicles">Vehicles</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="tel:0412850329" class="phone-number">0412 850 329</a>
+                <a href="tel:0412850329" class="btn btn-primary">Call Now</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Professional Automotive Repairs in <span class="hero-highlight">Homebush</span></h1>
+                <p>Expert mechanical services for passenger cars, sports cars, trucks and forklifts. Serving Sydney's Inner West with reliable, honest workmanship.</p>
+                <div class="hero-cta">
+                    <a href="tel:0412850329" class="btn btn-primary">Call 0412 850 329</a>
+                    <a href="#contact" class="btn btn-secondary">Get a Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="trust-bar">
+        <div class="trust-items">
+            <div class="trust-item">
+                <h3>Serving Homebush & Inner West</h3>
+                <p>Conveniently located on Parramatta Road</p>
+            </div>
+            <div class="trust-item">
+                <h3>Early Start for Trades</h3>
+                <p>Open from 6:30am weekdays</p>
+            </div>
+            <div class="trust-item">
+                <h3>Experienced Mechanical Team</h3>
+                <p>Professional service for all vehicles</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="services">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Our Services</h2>
+                <p>Comprehensive mechanical repairs and servicing for all types of vehicles and equipment</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <h3>General Mechanical Repairs</h3>
+                    <p>Complete mechanical repairs for all makes and models. From minor fixes to major overhauls, we handle it all with precision and care.</p>
+                    <a href="#contact" class="btn btn-primary btn-small">Enquire Now</a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <h3>Logbook Servicing</h3>
+                    <p>Maintain your manufacturer's warranty with our professional logbook servicing. We follow all required specifications and use quality parts.</p>
+                    <a href="#contact" class="btn btn-primary btn-small">Enquire Now</a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <h3>Sports & Performance</h3>
+                    <p>Specialised service for sports and performance vehicles. We understand the unique needs of high-performance machines.</p>
+                    <a href="#contact" class="btn btn-primary btn-small">Enquire Now</a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <h3>Trucks & Commercial</h3>
+                    <p>Expert repairs for light commercial vehicles and trucks. Keep your business fleet running smoothly with minimal downtime.</p>
+                    <a href="#contact" class="btn btn-primary btn-small">Enquire Now</a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <h3>Forklift Servicing</h3>
+                    <p>Professional forklift repairs and maintenance. We service all brands and ensure your equipment operates safely and efficiently.</p>
+                    <a href="#contact" class="btn btn-primary btn-small">Enquire Now</a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <h3>Diagnostics</h3>
+                    <p>Advanced diagnostic equipment to quickly identify issues. Accurate diagnosis means faster repairs and lower costs.</p>
+                    <a href="#contact" class="btn btn-primary btn-small">Enquire Now</a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <h3>Brakes & Suspension</h3>
+                    <p>Complete brake and suspension services. Safety is critical, and we ensure your vehicle stops and handles properly.</p>
+                    <a href="#contact" class="btn btn-primary btn-small">Enquire Now</a>
+                </div>
+
+                <div class="service-card fade-in">
+                    <h3>Engine & Drivetrain</h3>
+                    <p>Engine rebuilds, transmission repairs, and drivetrain services. We tackle the complex jobs other workshops avoid.</p>
+                    <a href="#contact" class="btn btn-primary btn-small">Enquire Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Why Choose J&S Automotive</h2>
+                <p>Your trusted partner for reliable automotive repairs in Sydney's Inner West</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item fade-in">
+                    <div class="feature-content">
+                        <h3>Reliable Turnaround</h3>
+                        <p>We understand your time is valuable. We work efficiently to get you back on the road quickly without compromising quality.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item fade-in">
+                    <div class="feature-content">
+                        <h3>Honest Pricing</h3>
+                        <p>No surprises, no hidden fees. We provide clear quotes and only recommend work that's actually needed.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item fade-in">
+                    <div class="feature-content">
+                        <h3>Experienced Mechanics</h3>
+                        <p>Our team brings years of hands-on experience with all types of vehicles, from passenger cars to heavy equipment.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item fade-in">
+                    <div class="feature-content">
+                        <h3>Commercial & Fleet Ready</h3>
+                        <p>We work with businesses and understand the importance of keeping your fleet operational. Fleet discounts available.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item fade-in">
+                    <div class="feature-content">
+                        <h3>No-Nonsense Service</h3>
+                        <p>Straight talk, honest advice. We're here to fix your vehicle properly, not to sell you unnecessary services.</p>
+                    </div>
+                </div>
+
+                <div class="feature-item fade-in">
+                    <div class="feature-content">
+                        <h3>Easy Communication</h3>
+                        <p>We keep you informed throughout the repair process. No mechanic jargon, just clear explanations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vehicles" class="vehicles-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Vehicles & Equipment We Service</h2>
+                <p>From family cars to heavy machinery, we've got you covered</p>
+            </div>
+
+            <div class="vehicles-grid">
+                <div class="vehicle-card fade-in">
+                    <img src="Images/car.jpg" alt="Passenger vehicles including sedans, hatchbacks and SUVs serviced at J&S Automotive Homebush" class="vehicle-image">
+                    <h3>Passenger Vehicles</h3>
+                    <p>All makes and models of cars, SUVs, and family vehicles</p>
+                </div>
+
+                <div class="vehicle-card fade-in">
+                    <img src="Images/sportcar.jpg" alt="Sports car and performance vehicle repairs at J&S Automotive Sydney" class="vehicle-image">
+                    <h3>Sports Cars</h3>
+                    <p>Performance and luxury vehicle specialists</p>
+                </div>
+
+                <div class="vehicle-card fade-in">
+                    <img src="Images/truck.jpg" alt="Truck and light commercial vehicle mechanic Parramatta Road Homebush" class="vehicle-image">
+                    <h3>Trucks</h3>
+                    <p>Light commercial and truck repairs and maintenance</p>
+                </div>
+
+                <div class="vehicle-card fade-in">
+                    <img src="Images/forklift.jpg" alt="Forklift servicing and repairs Sydney Inner West" class="vehicle-image">
+                    <h3>Forklifts</h3>
+                    <p>Complete forklift servicing and repairs for all brands</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="about-content">
+                <img src="Images/workshop.jpg" alt="J&S Automotive workshop in Homebush showing professional automotive repair facility" class="about-image fade-in">
+                <div class="about-text fade-in">
+                    <h2>About J&S Automotive</h2>
+                    <p>J&S Automotive has been serving the Homebush and Inner West community with honest, reliable mechanical repairs. Located on Parramatta Road, we're perfectly positioned to service both local residents and businesses across Sydney.</p>
+                    <p>We're not about flashy marketing or empty promises. We're about doing the job right the first time, treating your vehicle with respect, and giving you straight answers. Whether you drive a passenger car, run a sports car on weekends, operate a small business fleet, or need your forklift serviced, we have the skills and equipment to handle it.</p>
+                    <p>Our workshop opens early at 6:30am because we know tradies and business owners need to get going. We work efficiently, we communicate clearly, and we stand behind our work. That's the J&S way.</p>
+                    <a href="#contact" class="btn btn-primary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>What Our Customers Say</h2>
+                <p>Real feedback from real customers in Homebush and across Sydney</p>
+            </div>
+
+            <div class="rating-header fade-in">
+                <div class="rating-stars">★★★★★</div>
+                <div class="rating-text">4.9 out of 5 stars</div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">I've always had really positive experiences with J&S Automotive. They're friendly, approachable and very communicative throughout the whole process. They went to great lengths to problem-solve the issues with my car and took the time to explain things clearly so I always knew what was happening. I'd definitely recommend J&S Automotive to anyone looking for honest, reliable and helpful mechanics in the area.</p>
+                    <p class="testimonial-author">Natasha Doherty</p>
+                    <p class="testimonial-date">3 months ago</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">J&S AUTOMOTIVE is hands down the best workshop I've ever been to! A genuine family business run by a dedicated mother-and-son team, they stand out for their honesty, transparency, and personal care. They explained everything clearly with no upselling, just straightforward advice, and delivered exceptional workmanship—fast, reliable, and fairly priced.</p>
+                    <p class="testimonial-author">Medfa</p>
+                    <p class="testimonial-date">4 months ago</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">I have been a loyal customer of J&S Automotive in Homebush for several years, entrusting them with the maintenance of both my MY12 Nissan Pathfinder and MY20 Subaru Liberty. This family-owned business, run by the wonderful mother and son duo, Sheryl and Jacob, consistently delivers top-notch service. Their expertise and attention to detail ensure that my vehicles are always in excellent condition.</p>
+                    <p class="testimonial-author">Mathew Barrett</p>
+                    <p class="testimonial-date">8 months ago</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">Went in for a pink slip, and the service was super quick! Jacob is incredibly friendly and easy to deal with, making the whole process smooth. Sherly is absolutely lovely and very helpful. Highly recommend this place for anyone looking for efficient and hassle free service.</p>
+                    <p class="testimonial-author">Mohammed Sohail</p>
+                    <p class="testimonial-date">9 months ago</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">I cannot speak highly enough for this mechanical service. J&S Automotive attended to my needs extremely promptly. Sheryl was so professional & an extremely kind & courteous individual. Jacob - Mechanic, ticked all the boxes when seeking a reliable & trustworthy expert with your valued motor vehicle.</p>
+                    <p class="testimonial-author">Carl Veldze</p>
+                    <p class="testimonial-date">1 year ago</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">I have dealt with Tom for over 10 years when he was working for another mechanic and he has been with J&S for a number of years. I have been with J&S for a few years and I have never had a bad service. Friendly and trust worthy team and reasonable pricing. What more can you ask for.</p>
+                    <p class="testimonial-author">Cookie M</p>
+                    <p class="testimonial-date">1 year ago</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">While driving along Parramatta Road, I encountered a sudden issue with my tyre. I pulled into J&S Automotive and was promptly assisted. The staff quickly assessed the situation and efficiently addressed the issue. Their expertise and promptness were truly commendable. My daughter Lilly and I are incredibly grateful for their help and professionalism.</p>
+                    <p class="testimonial-author">Liyaa Ka</p>
+                    <p class="testimonial-date">1 year ago</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">I hadn't seen a mechanic for a few years as I'd moved from my much trusted previous one but I read the many positive reviews for J&S and felt confident it was the right place. Jacob and Sheryl are lovely. Jacob explained everything and was genuine and friendly. Happy to find another trustworthy place with great service.</p>
+                    <p class="testimonial-author">Sarah O'Keefe</p>
+                    <p class="testimonial-date">2 years ago</p>
+                </div>
+
+                <div class="testimonial-card fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">Only take my cars here. The best service, and great pricing. Only place I'll go for future performance and maintenance work. HIGHLY RECOMMEND. Services include battery, brake service & repair, exhaust, oil change, tyres, and transmission work.</p>
+                    <p class="testimonial-author">Thomas Gaul</p>
+                    <p class="testimonial-date">4 years ago</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="location-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Visit Us in Homebush</h2>
+                <p>Conveniently located on Parramatta Road</p>
+            </div>
+
+            <div class="location-content">
+                <div class="location-info fade-in">
+                    <div class="info-item">
+                        <h3>Address</h3>
+                        <p>242 Parramatta Rd<br>Homebush NSW 2140</p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Phone</h3>
+                        <p><a href="tel:0412850329">0412 850 329</a></p>
+                    </div>
+
+                    <div class="info-item">
+                        <h3>Opening Hours</h3>
+                        <ul class="hours-list">
+                            <li><span>Monday</span><span>6:30am - 3:30pm</span></li>
+                            <li><span>Tuesday</span><span>6:30am - 3:30pm</span></li>
+                            <li><span>Wednesday</span><span>6:30am - 3:30pm</span></li>
+                            <li><span>Thursday</span><span>6:30am - 3:30pm</span></li>
+                            <li><span>Friday</span><span>6:30am - 3:30pm</span></li>
+                            <li><span>Saturday</span><span>Closed</span></li>
+                            <li><span>Sunday</span><span>Closed</span></li>
+                        </ul>
+                        <p style="margin-top: 1rem; font-style: italic; color: var(--text-muted);">Closed on public holidays</p>
+                    </div>
+                </div>
+
+                <div class="map-container fade-in">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3313.0853629145986!2d151.0736507757082!3d-33.861690873229385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b12bb314a8f4435%3A0xcfe38d7fa76d6b2f!2sJ%26S%20Automotive!5e0!3m2!1sen!2sau!4v1766840639849!5m2!1sen!2sau" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Get a Quote</h2>
+                <p>Tell us about your vehicle and we'll get back to you promptly</p>
+            </div>
+
+            <form class="contact-form fade-in" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="5d694f87-dcf5-4159-a331-ad890b610787">
+                <input type="hidden" name="subject" value="New Enquiry from J&S Automotive Website">
+                
+                <div id="formMessage"></div>
+
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error">Please enter your name</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone *</label>
+                    <input type="tel" id="phone" name="phone" required>
+                    <span class="error">Please enter a valid phone number</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error">Please enter a valid email address</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required placeholder="Tell us about your vehicle and what service you need..."></textarea>
+                    <span class="error">Please enter a message</span>
+                </div>
+
+                <div class="form-submit">
+                    <!-- Cloudflare Turnstile CAPTCHA - Get your site key from https://www.cloudflare.com/products/turnstile/ -->
+                    <div class="cf-turnstile" data-sitekey="YOUR_TURNSTILE_SITE_KEY"></div>
+                    <button type="submit" class="btn btn-primary" id="submitBtn">Send Enquiry</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Service Areas</h3>
+                <p>We proudly service Homebush, Strathfield, Burwood, Ashfield, Concord, Rhodes, Flemington, Auburn, Lidcombe, and surrounding Inner West Sydney suburbs. Conveniently located on Parramatta Road for easy access.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#vehicles">Vehicles We Service</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p><strong>J&S Automotive</strong><br>
+                242 Parramatta Rd<br>
+                Homebush NSW 2140<br>
+                <a href="tel:0412850329">0412 850 329</a></p>
+                <p style="margin-top: 1rem;"><strong>Hours:</strong><br>
+                Mon-Fri: 6:30am - 3:30pm<br>
+                Closed weekends & public holidays</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 J&S Automotive. All rights reserved. | Professional mechanic services in Homebush, Sydney for cars, trucks, sports cars, and forklifts. Expert automotive repairs, logbook servicing, diagnostics, brakes, suspension, and engine work. Serving Inner West Sydney including Strathfield, Burwood, Ashfield, and Concord.</p>
+        </div>
+    </footer>
+
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mainNav = document.getElementById('mainNav');
+        const contactForm = document.getElementById('contactForm');
+        const formMessage = document.getElementById('formMessage');
+
+        menuToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                mainNav.classList.remove('active');
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            let isValid = true;
+            const formGroups = contactForm.querySelectorAll('.form-group');
+            
+            formGroups.forEach(group => {
+                group.classList.remove('invalid');
+                const input = group.querySelector('input, textarea');
+                
+                if (input.hasAttribute('required') && !input.value.trim()) {
+                    group.classList.add('invalid');
+                    isValid = false;
+                }
+                
+                if (input.type === 'email' && input.value.trim()) {
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    if (!emailRegex.test(input.value)) {
+                        group.classList.add('invalid');
+                        isValid = false;
+                    }
+                }
+                
+                if (input.type === 'tel' && input.value.trim()) {
+                    const phoneRegex = /^[\d\s\+\(\)\-]{8,}$/;
+                    if (!phoneRegex.test(input.value)) {
+                        group.classList.add('invalid');
+                        isValid = false;
+                    }
+                }
+            });
+            
+            if (isValid) {
+                const submitBtn = document.getElementById('submitBtn');
+                const originalText = submitBtn.textContent;
+                submitBtn.textContent = 'Sending...';
+                submitBtn.disabled = true;
+                
+                try {
+                    const formData = new FormData(contactForm);
+                    const response = await fetch(contactForm.action, {
+                        method: 'POST',
+                        body: formData
+                    });
+
+                    const data = await response.json();
+
+                    if (data.success) {
+                        formMessage.textContent = 'Thank you! Your enquiry has been sent successfully. We will contact you shortly.';
+                        formMessage.className = 'success';
+                        contactForm.reset();
+                        
+                        setTimeout(() => {
+                            formMessage.style.display = 'none';
+                        }, 5000);
+                    } else {
+                        throw new Error('Submission failed');
+                    }
+                } catch (error) {
+                    formMessage.textContent = 'Sorry, there was an error sending your message. Please call us directly at 0412 850 329.';
+                    formMessage.className = 'error';
+                } finally {
+                    submitBtn.textContent = originalText;
+                    submitBtn.disabled = false;
+                }
+            }
+        });
+
+        document.querySelectorAll('input, textarea').forEach(input => {
+            input.addEventListener('focus', () => {
+                input.closest('.form-group').classList.remove('invalid');
+            });
+        });
+
+        // Back to top button
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopBtn.classList.add('visible');
+            } else {
+                backToTopBtn.classList.remove('visible');
+            }
+        });
+        
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
